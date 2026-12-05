@@ -1,7 +1,11 @@
 return {
   "folke/which-key.nvim",
   opts = {
-    -- Leave opts empty to use all of which-key's smart defaults,
-    -- and it will automatically read your `desc` attributes and plugin keys.
+    spec = {
+      { "<leader>c", group = "Code" },
+      { "<leader>f", group = "Find" },
+      { "<leader>g", group = "Git" },
+      { "<leader>h", group = "Harpoon" },
+    },
   },
 }
