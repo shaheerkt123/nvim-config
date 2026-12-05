@@ -7,8 +7,9 @@ return {
   },
   keys = {
     -- Basic Harpoon Keymaps
-    { "<leader>a", function() require("harpoon"):list():add() end, desc = "Harpoon add file" },
-    { "<C-e>", function() local h = require("harpoon") h.ui:toggle_quick_menu(h:list()) end, desc = "Harpoon menu" },
+    { "<leader>ha", function() require("harpoon"):list():add() end, desc = "Harpoon add file" },
+    { "<leader>hr", function() require("harpoon"):list():remove() end, desc = "Harpoon remove file" },
+    { "<leader>hm", function() local h = require("harpoon") h.ui:toggle_quick_menu(h:list()) end, desc = "Harpoon menu" },
 
     { "<C-h>", function() require("harpoon"):list():select(1) end, desc = "Harpoon select 1" },
     { "<C-j>", function() require("harpoon"):list():select(2) end, desc = "Harpoon select 2" },
@@ -16,12 +17,12 @@ return {
     { "<C-l>", function() require("harpoon"):list():select(4) end, desc = "Harpoon select 4" },
 
     -- Toggle previous & next buffers
-    { "<C-S-P>", function() require("harpoon"):list():prev() end, desc = "Harpoon prev" },
-    { "<C-S-N>", function() require("harpoon"):list():next() end, desc = "Harpoon next" },
+    { "<leader>hp", function() require("harpoon"):list():prev() end, desc = "Harpoon prev" },
+    { "<leader>hn", function() require("harpoon"):list():next() end, desc = "Harpoon next" },
 
     -- Telescope Integration
     {
-      "<leader>h",
+      "<leader>ht",
       function()
         local harpoon = require("harpoon")
         local conf = require("telescope.config").values
